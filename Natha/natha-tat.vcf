@@ -1,17 +1,19 @@
 BEGIN:VCARD
 VERSION:3.0
 N:;Nathaly;;;
-FN:Nathaly - Natha.tat
-NICKNAME:Natha.tat
-ORG:Natha.tat
-TITLE:Tattoo artist, illustrator and drafter
+FN:Nathaly (Natha.TAT)
+ORG:Natha.TAT
+TITLE:Tattoo artist and illustrator
 TEL;TYPE=CELL,VOICE:+61426930105
+EMAIL;TYPE=INTERNET,WORK:nathalymelomanso@gmail.com
+URL;TYPE=WORK:https://iroves.github.io/Natha/
+URL;TYPE=OTHER:https://www.instagram.com/Natha.tat/
+item1.URL:https://venue.ink/@natha.tat
+item1.X-ABLabel:Bookings
+item2.URL:https://wa.me/61426930105
+item2.X-ABLabel:WhatsApp
+item3.URL:https://nathadotstore.com/
+item3.X-ABLabel:Online shop
 ADR;TYPE=WORK:;;Shop 7 & 8\, 60 Applebee Street;St Peters;NSW;2044;Australia
-URL:https://maps.app.goo.gl/4BwaLYTXd6XYP9GZA?g_st=ic
-URL:https://nathatat.com/
-URL:https://nathadotstore.com/
-URL:https://natha-artist-card.equalcocoa4.chatgpt.site/#connect
-X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/Natha.tat
-NOTE:Tattoos\, illustration and original art. Book at https://venue.ink/@na
- tha.tat
+NOTE:Understairs Ink. Tattoos\, illustration and original art.
 END:VCARD
